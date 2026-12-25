@@ -1,0 +1,61 @@
+SHORT DESCRIPTION
+Record yourself without looking at your phone! Remote, voice and flash cues.
+
+FULL DESCRIPTION
+CameraFeedback makes filming yourself easier when your phone is on a tripod, out of reach, or positioned where you can't see the screen.
+
+Press a button on your Bluetooth remote or wireless keyboard to start and stop video recording. Voice and flash cues tell you when recording starts and stops.
+
+USE OF THE ACCESSIBILITYSERVICE API
+
+CameraFeedback uses Android's AccessibilityService API. It is required for the app's core feature: controlling your camera app from a Bluetooth remote and showing you when it is recording. With your consent, the app uses the AccessibilityService API to:
+
+• Receive the key press from your Bluetooth remote or wireless keyboard.
+• Check whether a camera app is on screen, and open the camera if none is.
+• Read the buttons shown in your camera app, to know whether it is ready or recording.
+• Tap the record, stop and light controls for you.
+• Show the READY / REC indicator over the camera.
+• During the optional setup of another camera app, show a guide over it and remember the record, stop and light buttons you tap.
+
+Your data: CameraFeedback does not send or share any data accessed through the AccessibilityService API. It reads screen content only in camera apps. Your remote's name and identifier, the camera controls you teach it and the last camera used are saved only on your phone.
+
+Your choice: the app explains this use and asks for your consent first. The service stays off until you turn it on yourself, and you can turn it off at any time in Settings › Accessibility. CameraFeedback is not an accessibility tool for people with disabilities.
+
+HOW IT WORKS
+
+• Press your remote once: CameraFeedback says “Recording”, flashes the rear LED as a countdown, and then starts the video. The voice cue plays before recording begins, so it stays out of your video.
+• Press it again: recording stops, CameraFeedback says “Recording stopped”, and one longer flash confirms it.
+
+No need to look at your phone or wonder whether the camera is recording! Voice cues are optional: turn on “Announce start and stop” in the app.
+
+CUSTOMIZE YOUR REMOTE
+
+• Teach CameraFeedback the button you want to use on your paired Bluetooth remote or wireless keyboard.
+• Works with most buttons that send a key press to Android. System buttons such as Power and Home can't be used.
+
+CUSTOMIZE VOICE AND FLASH SIGNALS
+
+• Record your own start and stop cues in the app, up to 10 seconds each.
+• Or choose your own audio files.
+• Set the number of flashes, how long each one lasts and the gap between them.
+• Use different flash patterns for starting and stopping.
+
+WORKS WITH YOUR CAMERA APP
+
+• Google Pixel Camera works without extra setup when it is set to English.
+• Other camera apps, such as Open Camera, can be set up once with a short on-screen guide.
+• A READY / REC indicator over the camera shows the recording status at a glance.
+
+PERFECT FOR
+
+• Vlogging and filming yourself.
+• Videos with your phone on a tripod.
+• Tutorials and presentations.
+• Fitness and workout videos.
+• Starting and stopping a recording from a distance.
+
+YOUR PHONE, YOUR CONTROL
+
+No account, no ads, no analytics and no internet access. The microphone is used only while you record a custom cue in the app.
+
+Set up your remote, customize your cues and start recording without worrying about what's happening on your phone screen.
